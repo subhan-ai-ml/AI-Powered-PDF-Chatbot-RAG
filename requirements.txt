@@ -1,0 +1,9 @@
+# Starter dependencies; pin tested versions as the project develops.
+jupyter
+pypdf
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+streamlit
+python-dotenv

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local vector databases / indexes
+chroma/
+chroma_db/
+faiss_index/
+vectorstore/
+
+# Private or local documents
+*.pdf
+*.docx
+*.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
