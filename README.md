@@ -86,5 +86,5 @@ pip install -r requirements.txt
 
 **Subhan Khan**  
 GitHub: [@subhan-ai-ml](https://github.com/subhan-ai-ml)  
-LinkedIn: [Subhan Khan](https://www.linkedin.com/in/mr-subhan-027a42217/)
+LinkedIn: [Subhan ](https://www.linkedin.com/in/mr-subhan-027a42217/)
 
